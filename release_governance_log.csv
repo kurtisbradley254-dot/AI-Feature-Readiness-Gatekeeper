@@ -1,0 +1,4 @@
+Feature Name,Environment,Confidence,Gate Decision,CAB Note,Timestamp
+Customer Support RAG Auto-Responder,Production,0.95,APPROVE_RELEASE,,2026-12-04 22:05:21
+Automated Contract Clause Extractor,Production,0.3,BLOCK_RELEASE,,2026-12-04 22:05:21
+Real-Time Inventory Anomaly Predictor,Canary,0.7,APPROVE_RELEASE,DBA sign-off verified,2026-12-04 22:05:21
