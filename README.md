@@ -1,7 +1,8 @@
 # AI-Feature-Readiness-Gatekeeper# AI Feature Readiness & Change-Impact Gatekeeper
 **Role:** IT / AI Project Manager & Release Architect | **Stack:** Python, Gemini API, Pydantic, Pandas, ipywidgets
 
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab](https://google.com)](https://colab.research.google.com/github/kurtisbradley254-dot/AI-Feature-Readiness-Gatekeeper/blob/main/AI_Feature_Readiness_Gatekeeper.ipynb)
+
 
 ## 1. Business Problem
 Deploying generative AI and ML features into production without standardized Definition of Done (DoD) checks creates severe risks—including unmeasured hallucination rates, uncapped API token spend, credential leaks in release notes, and missing rollback mechanisms.
