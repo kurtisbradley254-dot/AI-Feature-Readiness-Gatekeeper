@@ -1,4 +1,4 @@
-# AI-Feature-Readiness-Gatekeeper# AI Feature Readiness & Change-Impact Gatekeeper
+# AI Feature Readiness & Change-Impact Gatekeeper
 **Role:** IT / AI Project Manager & Release Architect | **Stack:** Python, Gemini API, Pydantic, Pandas, ipywidgets
 
 [![Open In Colab](https://google.com)](https://colab.research.google.com/github/kurtisbradley254-dot/AI-Feature-Readiness-Gatekeeper/blob/main/AI_Feature_Readiness_Gatekeeper.ipynb)
